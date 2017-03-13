@@ -1,9 +1,3 @@
----
-title: Python新手引导第二篇
-categories:
-- Python新手引导
----
-# Python新手引导 第三篇-Python基础和字符编码
 > ###阅读本文需要4.66分钟
 
 <!--more-->
